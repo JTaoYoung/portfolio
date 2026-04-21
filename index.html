@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0b0d12" />
+    <title>你的名字 · 个人作品集</title>
+    <meta
+      name="description"
+      content="一个简洁高级的个人作品集网站，展示视频、图片与项目案例。"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <canvas id="bg-canvas" aria-hidden="true"></canvas>
+
+    <header class="topbar glass">
+      <a class="brand" href="#top">
+        <span class="brand-mark"></span>
+        <span>你的名字</span>
+      </a>
+      <nav class="nav-links" aria-label="主导航">
+        <a href="#works">作品</a>
+        <a href="#about">关于我</a>
+        <a href="#contact">联系</a>
+      </nav>
+      <button class="ghost-btn" id="toggleMotion" type="button">动效开</button>
+    </header>
+
+    <main id="top">
+      <section class="hero section">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Portfolio · Video / Design / Creative</p>
+          <h1>用作品，讲清楚我是谁。</h1>
+          <p class="lead">
+            这里展示我的视频、视觉设计与个人项目案例。页面支持分类筛选、视频预览、响应式浏览，任何人都能通过链接直接打开查看。
+          </p>
+          <div class="hero-actions">
+            <a class="primary-btn" href="#works">浏览作品</a>
+            <a class="secondary-btn" href="#contact">联系我</a>
+          </div>
+        </div>
+
+        <div class="hero-stats glass reveal">
+          <div>
+            <span class="stat-number" data-count="12">0</span>
+            <span class="stat-label">精选作品</span>
+          </div>
+          <div>
+            <span class="stat-number" data-count="4">0</span>
+            <span class="stat-label">作品分类</span>
+          </div>
+          <div>
+            <span class="stat-number" data-count="100">0</span>
+            <span class="stat-label">公开可访问</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="works" class="section">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">Selected Works</p>
+            <h2>作品集</h2>
+          </div>
+          <div class="filters" id="filters"></div>
+        </div>
+
+        <div class="grid" id="portfolioGrid" aria-live="polite"></div>
+      </section>
+
+      <section id="about" class="section split">
+        <div class="glass about-card reveal">
+          <p class="eyebrow">About</p>
+          <h2>专注视频、视觉与内容表达</h2>
+          <p>
+            我会把复杂的信息整理成容易理解、具有审美感的展示方式。这个网站是我的公开作品集，适合合作方、朋友和任何想了解我作品的人直接访问。
+          </p>
+        </div>
+        <div class="glass process-card reveal">
+          <p class="eyebrow">What I Do</p>
+          <ul class="steps">
+            <li><span>01</span> 视频剪辑与包装</li>
+            <li><span>02</span> 视觉设计与海报</li>
+            <li><span>03</span> AI 创意内容</li>
+            <li><span>04</span> 个人项目展示</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="contact" class="section contact-section reveal">
+        <div class="glass contact-card">
+          <p class="eyebrow">Contact</p>
+          <h2>欢迎联系我</h2>
+          <p>你可以在这里放邮箱、微信、X、小红书或其他社媒链接。</p>
+          <a class="primary-btn" href="mailto:hello@example.com">hello@example.com</a>
+        </div>
+      </section>
+    </main>
+
+    <dialog class="viewer" id="viewer">
+      <button class="viewer-close" id="closeViewer" type="button" aria-label="关闭预览">×</button>
+      <div class="viewer-content">
+        <video id="viewerVideo" controls playsinline></video>
+        <div class="viewer-meta">
+          <p class="eyebrow" id="viewerCategory"></p>
+          <h3 id="viewerTitle"></h3>
+          <p id="viewerDetails"></p>
+        </div>
+      </div>
+    </dialog>
+
+    <template id="workTemplate">
+      <article class="work-card glass reveal">
+        <div class="cover-wrap">
+          <img class="cover" alt="作品封面" />
+          <div class="card-overlay"></div>
+          <button class="play-btn" type="button">查看</button>
+        </div>
+        <div class="work-info">
+          <div>
+            <p class="work-category"></p>
+            <h3 class="work-title"></h3>
+          </div>
+          <div class="work-meta"></div>
+        </div>
+      </article>
+    </template>
+  </body>
+</html>

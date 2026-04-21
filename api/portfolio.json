@@ -1,0 +1,78 @@
+{
+  "_refreshed_at": "2026-04-22T00:00:00+00:00",
+  "_count": 8,
+  "items": [
+    {
+      "title": "品牌片头 · Aurora",
+      "categories": ["视频", "品牌"],
+      "duration": "00:18",
+      "tools": "After Effects · Premiere",
+      "description": "品牌视觉片头，强调节奏和质感。",
+      "cover": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80",
+      "video": "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"
+    },
+    {
+      "title": "产品展示 · Glass UI",
+      "categories": ["设计", "商业"],
+      "duration": "静态页",
+      "tools": "Figma · Framer",
+      "description": "面向产品展示的视觉页面。",
+      "cover": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=80",
+      "video": "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"
+    },
+    {
+      "title": "AI 影像实验",
+      "categories": ["AI 创作"],
+      "duration": "00:12",
+      "tools": "ComfyUI · Runway",
+      "description": "AI 生成视觉实验合集。",
+      "cover": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1200&q=80",
+      "video": "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"
+    },
+    {
+      "title": "城市纪实 · Night Walk",
+      "categories": ["摄影", "视频"],
+      "duration": "00:24",
+      "tools": "Lightroom · Premiere",
+      "description": "夜景与街头氛围的纪实风格。",
+      "cover": "https://images.unsplash.com/photo-1493246507139-91e8fad9978e?auto=format&fit=crop&w=1200&q=80",
+      "video": "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"
+    },
+    {
+      "title": "活动海报系列",
+      "categories": ["平面设计"],
+      "duration": "系列",
+      "tools": "Photoshop · Illustrator",
+      "description": "统一视觉语言的活动物料。",
+      "cover": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1200&q=80",
+      "video": "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"
+    },
+    {
+      "title": "短片剪辑 · Motion Cut",
+      "categories": ["视频"],
+      "duration": "00:30",
+      "tools": "Premiere · AE",
+      "description": "强调节奏与转场的短片。",
+      "cover": "https://images.unsplash.com/photo-1487412912498-0447578fcca8?auto=format&fit=crop&w=1200&q=80",
+      "video": "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"
+    },
+    {
+      "title": "个人项目 · Dashboard",
+      "categories": ["开发", "UI"],
+      "duration": "原型",
+      "tools": "HTML · CSS · JS",
+      "description": "一页式数据仪表盘原型。",
+      "cover": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80",
+      "video": "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"
+    },
+    {
+      "title": "视觉封面合集",
+      "categories": ["封面", "品牌"],
+      "duration": "合集",
+      "tools": "Midjourney · Photoshop",
+      "description": "用于作品集和社媒的封面设计。",
+      "cover": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+      "video": "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"
+    }
+  ]
+}
